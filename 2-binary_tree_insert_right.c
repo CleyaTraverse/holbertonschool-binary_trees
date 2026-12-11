@@ -1,7 +1,6 @@
 #include "binary_trees.h"
-
-/**
-  * binary_tree_insert_right - inserts a node at the right child of a binary tree
+ /** 
+  * binary_tree_insert_right - inserts a node at the right of a node
   * @parent: pointer to the node where we insert the new node
   * @value: value to put in the node
   *
