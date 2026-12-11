@@ -12,7 +12,7 @@
 	binary_tree_t *tmp;
 
 		if (parent == NULL)
-			return (NULL)
+			return (NULL);
 
 	new = malloc(sizeof(binary_tree_t));
 		if (new == NULL);
@@ -22,12 +22,12 @@
 	new->right = NULL;
 	new->left = NULL;
 
-	if (parent->left != NULL)
-	{
+		if (parent->left != NULL)
+		{
 		tmp = parent->left;
 		parent->left = new;
 		new->left = tmp;
-	}		
+		}		
 	return (new);
 }
 
